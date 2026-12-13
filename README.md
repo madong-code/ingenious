@@ -1,79 +1,158 @@
-<h1 align="center" style="margin: 30px 0 30px; font-weight: bold;">Ingenious 工作流引擎</h1>
-<h4 align="center">基于 PHP 面向对象编程（OOP） 设计的国产自研工作流引擎</h4>
+# Ingenious 工作流引擎（v2 · 已停止迭代）
+
+> ⚠️ **重要声明：Ingenious v2 已停止迭代。**
+> 本版本不再新增功能、不再跟进新特性需求，仅作为历史版本存档保留。
+> 新项目请直接使用 **v3（Madong Workflow）**，仓库地址见下方「v3 迁移指引」。
 
 <p align="center">
     <a href="https://gitee.com/ingenstream/ingenious/blob/master/LICENSE"><img src="https://img.shields.io/static/v1?label=License&message=Apache%202.0&color=blue"></a>
     <a href="#"><img src="https://compass.gitee.com/badge/sen9f094.svg" alt="OSS Compass Analyze" /></a>
-    <a href="https://gitee.com/ingenstream/ingenious"><img src="https://img.shields.io/badge/Language-PHP8-orange?style=flat-square&logo=&#42"></a>
-    <a href='https://gitee.com/ingenstream/ingenious/stargazers'><img src='https://gitee.com/ingenstream/ingenious/badge/star.svg?theme=dark' alt='star'></img></a>
-    <a href="https://gitcode.com/motion-code/ingenious"><img src="https://gitcode.com/motion-code/ingenious/star/badge.svg"></a>
-    <a href="#"><img src="https://img.shields.io/github/v/tag/kzhzjdyw888/ingenious.svg?label=Version"></a>
+    <a href="https://gitee.com/ingenstream/ingenious"><img src="https://img.shields.io/badge/Language-PHP8-orange?style=flat-square"></a>
+    <a href="https://gitee.com/ingenstream/ingenious/stargazers"><img src="https://img.shields.io/gitee/stars/ingenstream/ingenious?theme=dark" alt="star"></a>
 </p>
 
-## 介绍
-ingenious-v2是一款基于 PHP 面向对象编程（OOP）设计的国产自研工作流引擎，专为企业级应用而设计。它以灵活轻巧为核心理念，功能全面且强大，各组件设计独立而又高度协同，展现出卓越的可扩展性，完美适配大型项目的复杂需求。
+---
 
-## 核心功能
+## 一、版本状态说明
 
-- 流程流转灵活：支持常规的流程流转操作，如跳转、回退、审批和任意跳转，确保流程能够灵活应对各种场景。
-- 转办与终止：支持任务转办和终止功能，确保任务能够按照预期流转并最终回到发起人手中。
-- 会签支持：无论是串行会签还是并行会签，该引擎都能轻松应对，确保多个参与者的意见能够得到有效整合。
-- 业务项目独立：业务项目可以不依赖流程设计器进行开发，降低了业务与流程的耦合度，提高了系统的灵活性和可维护性。
-- 权限配置灵活：支持角色、部门和用户等多维度的权限配置，确保系统的安全性。
-- 丰富的扩展功能：支持监听器、参数传递、动态权限等高级功能，为开发者提供了丰富的扩展接口。同时，还支持互斥网关、并行网关等高级流程控制组件。
-- 自定义任务与拦截器：支持自定义任务类型和处理逻辑，以及前置和后置拦截器的配置，满足个性化的业务需求。
-- 子流程与委托：支持子流程的管理和委托功能，提高流程的可读性和可维护性。
-- 时限控制与调度：提供时限控制功能，支持超时自动处理，并提供任务调度接口，方便用户进行任务管理。
-- 事件订阅：支持事件订阅功能，允许用户在特定事件发生时执行自定义逻辑。
-- ORM框架兼容：支持不同ORM框架系统使用，方便用户根据自身需求选择合适的ORM框架。
+| 项目 | 说明 |
+| --- | --- |
+| 当前状态 | 🛑 **停止迭代（End of Life）** |
+| 维护范围 | 不新增功能、不跟进新需求；严重缺陷不保证修复 |
+| 建议用途 | 仅在存量项目、历史学习、方案参考场景下使用 |
+| 新项目选择 | 请使用 v3（Madong Workflow） |
+| 分支说明 | `master` 为 v2 最终版，历史示例与在线演示不再维护 |
 
-## 适配 v2-demo
+## 二、v3 迁移指引
 
-为了方便用户快速上手和了解 Ingenious v2 工作流引擎的功能，我们提供了基于thinkphp 8.1+ 一键安装demo。这个 demo
-包含了一个完整的项目示例，展示了如何使用 ingenious v2 引擎实现工作流管理功能。您可以体验到引擎的流程设计、任务管理、权限配置等核心功能，并可以根据自己的需求进行定制和扩展。
+v3 是本工作流引擎的后续版本，包名与命名空间已调整，**v2 与 v3 不兼容**，升级需按迁移文档改造。
 
-您可以通过访问分支v2-demo代码仓库来获取这个demo源码，并在本地环境中进行部署和运行。
+| 项目 | v2（本仓库） | v3 |
+| --- | --- | --- |
+| 包名 | `madong/ingenious` | `madong/workflow` |
+| 命名空间 | `madong\ingenious` | `madong\workflow` |
+| PHP 要求 | PHP 8 | PHP 8.1+ |
+| 仓库地址 | gitee.com/ingenstream/ingenious | Gitee：motion-code/workflow-engine<br>GitHub 镜像：madong-code/workflow-engine |
+| 在线演示 | 已停止 | <https://v3.demo-flow.madong.tech/> |
+| 状态 | 停止迭代 | 持续维护 |
 
-## 主要特性
+**获取 v3 的官方入口：**
 
-- PHP8强类型支持：采用PHP8强类型（严格模式）进行开发，提高代码的稳定性和可维护性。
-- PSR规范升级：升级PSR规范依赖版本，确保代码符合最新的PHP开发标准。
-- 主流框架支持：支持PHP主流框架如ThinkPHP、Webman、Laravel、Hyperf等，方便用户快速集成到现有项目中。
-- 主流设计器兼容：支持主流流程设计器如logicFlow、AntV X6等，提供丰富的流程设计工具。
+- 在线演示：<https://v3.demo-flow.madong.tech/>
+- Gitee 仓库：<https://gitee.com/motion-code/workflow-engine>
+- 官网：<https://www.madong.tech/>
 
-## 在线体验
-> 演示地址:
-[https://flow.madong.tech/admin/login/index](https://flow.madong.tech/admin/login/index)  
+> 说明：v1（`madong/ingenious`）与 v2 均为历史版本，早期仓库路径为 `ingenstream/ingenious`，已停止演进。
 
-> 项目演示：[https://admin.nexus.madong.tech/ ](https://admin.nexus.madong.tech/ )  admin 123456  注：该作品非开源项目
+**迁移建议步骤：**
 
+1. 在独立分支或新工程中引入 v3，先跑通最小流程（发起 → 审批 → 结束）。
+2. 对照 v3 文档梳理差异点：包名/命名空间、流程定义存储结构、监听器与拦截器接口、权限配置方式。
+3. 将业务侧对引擎的调用收敛到适配层，减少后续版本升级的改动面。
+4. 存量流程数据迁移前先做备份与回滚预案，按流程定义分批灰度切换。
 
+## 三、v2 项目介绍
 
-## 安装
+Ingenious-v2 是基于 PHP 面向对象编程（OOP）设计的国产自研工作流引擎，面向企业级应用场景。设计上强调**轻量灵活**：各组件保持独立、职责清晰，同时可协同组合，具备良好的可扩展性，能够适配大型项目的复杂流程需求。
 
-* 安装Composer
-* composer require madong/ingenious
+## 四、核心功能
 
-## 链接
+**流程流转**
+
+- 支持审批、回退、跳转、任意跳转等常规流转操作
+- 支持任务转办与流程终止，流程可回到发起人手中
+
+**会签**
+
+- 串行会签与并行会签均支持，便于整合多参与方意见
+
+**业务解耦**
+
+- 业务项目可不依赖流程设计器独立开发，降低业务与流程的耦合度
+
+**权限体系**
+
+- 支持角色、部门、用户等多维度权限配置
+- 支持动态权限
+
+**扩展能力**
+
+- 监听器、参数传递
+- 互斥网关、并行网关等高级流程控制组件
+- 自定义任务类型与前置/后置拦截器
+
+**流程编排**
+
+- 支持子流程与委托，提升流程可读性与可维护性
+
+**调度与时限**
+
+- 支持任务时限控制与超时自动处理
+- 提供任务调度接口
+
+**事件机制**
+
+- 支持事件订阅，可在特定事件发生时执行自定义逻辑
+
+**ORM 兼容**
+
+- 可适配不同 ORM 框架，便于融入既有技术栈
+
+## 五、技术特性
+
+- **PHP 8 强类型**：采用严格模式开发，提升代码稳定性与可维护性
+- **遵循 PSR 规范**：依赖版本跟随最新 PHP 开发标准
+- **多框架适配**：ThinkPHP、Webman、Laravel、Hyperf 等
+- **设计器兼容**：LogicFlow、AntV X6 等主流流程设计器
+
+## 六、安装（v2，新项目不推荐）
+
+```bash
+composer require madong/ingenious
+```
+
+新项目请改用 v3：
+
+```bash
+composer require madong/workflow:^3.0
+```
+
+## 七、在线演示（v3）
+
+> 🔗 体验地址：<https://v3.demo-flow.madong.tech/>
+> 演示的是 **Ingenious v3（Madong Workflow）流程中心**，无需安装、无需本地部署，打开即可体验。
+
+演示覆盖完整流程中心的业务场景：
+
+- 工作台、发起申请
+- 待办 / 已办 / 抄送
+- 流程定义与流程设计
+- 审批委托、流程监控
+
+内置 5 条种子流程可直接试跑：请假、差旅报销、会签、并行分支、自定义节点。
+
+**v3 安装与本地运行**
+
+```bash
+composer require madong/workflow:^3.0
+```
+
+包已发布至 Packagist，无需配置 VCS。Demo 目录提供开箱即跑的流程中心示例（PDO + 原生 SQL 存储、原生 PHP REST API、visual-flow 设计器直挂，无需 Node 构建链），具体启动命令以 v3 仓库 `README` 为准。
+
+## 八、声明
+
+- 开源协议：Apache License 2.0
+- 严禁将本项目集成于任何违法违规程序，坚决抵制网络诈骗行为
+- v2 停止迭代后，不再承诺响应新需求与功能类 Issue
+
+如果本项目对你有帮助，欢迎在仓库右上角点亮 ⭐ Star 支持。
 
 ---
 
-> 官方：
-https://www.madong.tech/
+**相关链接**
 
-
-> 腾讯频道:
-[pd52261144](https://pd.qq.com/s/3edfwx2lm)
-
-> 纷传圈子:
-[https://pc.fenchuan8.com/#/index?forum=84868&yqm=M9RJ](https://pc.fenchuan8.com/#/index?forum=84868&yqm=M9RJ)
-
-
----
-
-~~~
-对您有帮助的话，你可以在下方赞助我们，让我们更好的维护开发，谢谢！
-特别声明：坚决打击网络诈骗行为，严禁将本插件集成在任何违法违规的程序上。
-~~~
-
-如果对您有帮助，您可以点右上角 💘Star💘支持
+- 在线演示（v3）：<https://v3.demo-flow.madong.tech/>
+- v3 仓库：<https://gitee.com/motion-code/workflow-engine>
+- 官网：<https://www.madong.tech/>
+- 腾讯频道：<https://pd.qq.com/s/3edfwx2lm>
+- 纷传圈子：<https://pc.fenchuan8.com/#/index?forum=84868&yqm=M9RJ>
